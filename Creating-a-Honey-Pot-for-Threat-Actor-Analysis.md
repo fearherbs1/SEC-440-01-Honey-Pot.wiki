@@ -12,6 +12,4 @@
 
 ## [ZeroTier]() 
 
-## [Monitor]() 
-
 ## [Reports]() 
