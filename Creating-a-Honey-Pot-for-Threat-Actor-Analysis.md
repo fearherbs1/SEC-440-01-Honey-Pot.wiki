@@ -7,7 +7,7 @@
 ## [Windows Shared Folder]()
 
 ## [Logging]()
-### [Elastic Stack](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/blob/main/logging_setup.md) - [Graylog]()  
+### [Elastic Stack](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/blob/main/Elastic_logging_setup.md) - [Graylog]()  
 
 ## [ZeroTier]() 
 
