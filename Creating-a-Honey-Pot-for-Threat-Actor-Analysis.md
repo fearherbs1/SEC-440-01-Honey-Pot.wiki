@@ -7,8 +7,8 @@
 ## [Windows Shared Folder]()
 
 ## [Logging]()
-  ### [Elastic Stack]()
-  ### [Graylog]()  
+   ### [Elastic Stack]()
+   ### [Graylog]()  
 
 ## [ZeroTier]() 
 
