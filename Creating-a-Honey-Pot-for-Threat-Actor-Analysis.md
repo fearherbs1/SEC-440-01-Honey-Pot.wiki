@@ -1,14 +1,14 @@
 # Table of Contents
 
-## [Active Directory and DNS]()
+**## [Active Directory and DNS]()**
 
-## [Windows IIS Web-Sever]()
+**## [Windows IIS Web-Sever]()**
 
-## [Windows Shared Folder]()
+**## [Windows Shared Folder]()**
 
-## [Logging]()
+**## [Logging]()**
 ### [Elastic Stack]() - [Graylog]()  
 
-## [ZeroTier]() 
+**## [ZeroTier]() **
 
-## [Reports]() 
+**## [Reports]() **
