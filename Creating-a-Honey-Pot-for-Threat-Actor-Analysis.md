@@ -3,7 +3,7 @@
 ## [Active Directory and DNS](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/wiki/Active-Directory-and-DNS)
   * [Install](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/wiki/Active-Directory-and-DNS#installing-active-directory-and-dns)
   * [Clients](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/wiki/Active-Directory-and-DNS#joining-clients-to-domain)
-  * [Creating Users & Groups](Creating Fake Users and Group)
+  * [Creating Users & Groups](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/wiki/Active-Directory-and-DNS#creating-fake-users-and-group)
 
 ## [Logging](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/wiki/Logging)
   * [Elastic Stack](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/blob/main/Elastic_logging_setup.md)
