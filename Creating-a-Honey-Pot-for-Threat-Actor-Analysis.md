@@ -12,6 +12,8 @@
 ## [Windows IIS Web-Sever](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/wiki/Windows-IIS-Web-Sever)
 
 ## [Windows Shared Folder](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/wiki/Windows-Shared-Folder)
+  * [Install](https://docs.microsoft.com/en-us/windows-server/networking/branchcache/deploy/install-a-new-file-server-as-a-content-server)
+  * [Globally Writable Folder](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/wiki/Windows-Shared-Folder#creating-a-globally-writable-shared-folder)
 
 ## [ZeroTier](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/wiki/ZeroTier) 
 
