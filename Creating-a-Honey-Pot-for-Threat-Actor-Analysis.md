@@ -2,9 +2,10 @@
 
 ## [Active Directory and DNS](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/wiki/Active-Directory-and-DNS)
 
+
 ## [Logging](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/wiki/Logging)
-### [Elastic Stack](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/blob/main/Elastic_logging_setup.md)
-### [Graylog](https://docs.graylog.org/docs/ubuntu) - [Graylog Install Script](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/blob/main/graylog.bash)
+  * [Elastic Stack](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/blob/main/Elastic_logging_setup.md)
+  * [Graylog](https://docs.graylog.org/docs/ubuntu) - [Graylog Install Script](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/blob/main/graylog.bash)
 
 ## [Windows IIS Web-Sever](https://github.com/fearherbs1/SEC-440-01-Honey-Pot/wiki/Windows-IIS-Web-Sever)
 
