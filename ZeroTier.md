@@ -1,1 +1,1 @@
-#[Using ZeroTier To Route Traffic Through an Offsite Wan](https://harivemula.com/2021/09/18/routing-all-traffic-through-home-with-zerotier-on-travel/)
+# [Using ZeroTier To Route Traffic Through an Offsite Wan](https://harivemula.com/2021/09/18/routing-all-traffic-through-home-with-zerotier-on-travel/)
